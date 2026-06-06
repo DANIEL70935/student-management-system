@@ -1,0 +1,95 @@
+:root{
+  --bg:#0b1220;
+  --card: rgba(30,41,59,0.95);
+  --text:#e7eefc;
+  --muted: rgba(231,238,252,0.72);
+  --primary:#7c5cff;
+  --danger:#ff4d6d;
+  --ok:#2de08d;
+  --border: rgba(255,255,255,0.12);
+  --shadow: 0 16px 40px rgba(0,0,0,0.35);
+}
+
+*{ box-sizing:border-box; }
+body{
+  margin:0;
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(124,92,255,0.25), transparent 60%),
+              radial-gradient(900px 500px at 90% 10%, rgba(45,224,141,0.18), transparent 55%),
+              var(--bg);
+  color:var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+a{ color:inherit; text-decoration:none; }
+button, input, select, textarea{ font-family:inherit; }
+
+.container{
+  width: min(1100px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.card{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.table{
+  width:100%;
+  border-collapse: collapse;
+  overflow:hidden;
+}
+.table th, .table td{
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 10px 12px;
+  text-align:left;
+  font-size: 14px;
+}
+.table th{ color: var(--muted); font-weight: 600; }
+
+.btn{
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 12px;
+  cursor:pointer;
+}
+.btnPrimary{
+  border: 1px solid rgba(124,92,255,0.4);
+  background: rgba(124,92,255,0.2);
+}
+.btnDanger{
+  border: 1px solid rgba(255,77,109,0.35);
+  background: rgba(255,77,109,0.16);
+}
+
+.input{
+  width:100%;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 12px;
+  padding: 10px 12px;
+  color: var(--text);
+}
+
+.row{ display:flex; gap: 12px; }
+.col{ display:flex; flex-direction:column; gap: 10px; }
+
+@media (max-width: 760px){
+  .row{ flex-direction:column; }
+}
+select.input {
+  color: white;
+  background: #243247;
+}
+
+select.input option {
+  background: #1a2235;
+  color: white;
+}
+
+/* Tailwind base layer is imported from tailwind.css in main.jsx */
+
+
